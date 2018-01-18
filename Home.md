@@ -1,1 +1,1 @@
-Welcome to the SpringMVCExample wiki!
+Forget about anything you have been told about software engineering. Here is how we do a project in the real life.
